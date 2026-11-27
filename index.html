@@ -44,7 +44,7 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      min-height: 660px;
+      min-height: 640px;
     }
 
     /* 상단 헤더 */
@@ -133,7 +133,7 @@
     }
     .guide-text p { font-size: 0.96rem; line-height: 1.55; }
 
-    /* 단계 탭 표시기 (사전학습 -> 미션/퀴즈) */
+    /* 단계 표시기 */
     .step-stepper {
       display: flex;
       gap: 8px;
@@ -220,25 +220,25 @@
     .btn-primary { background: var(--coral); color: var(--white); }
     .btn-mint { background: var(--mint); color: var(--text); }
     .btn-yellow { background: var(--yellow); color: var(--text); }
-    .btn-sky { background: var(--sky); color: var(--white); }
     .btn-gray { background: #E9ECEF; color: var(--text); font-size: 0.9rem; padding: 8px 14px; }
 
-    /* 허브 그리드 */
+    /* 허브 그리드 (간결 카드) */
     .day-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
     }
     .day-card {
       background: var(--white);
       border: 3px solid var(--sky);
       border-radius: 20px;
-      padding: 16px;
+      padding: 18px 20px;
       cursor: pointer;
       transition: all 0.2s;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-height: 132px;
     }
     .day-card:hover { transform: translateY(-4px); border-color: var(--coral); background: var(--sky-light); }
     .day-card.completed { border-color: var(--mint-dark); background: #E6FCF5; }
@@ -247,19 +247,17 @@
       background: var(--sky);
       color: var(--white);
       font-family: 'Jua', sans-serif;
-      padding: 3px 11px;
+      padding: 4px 12px;
       border-radius: 12px;
-      font-size: 0.85rem;
-      margin-bottom: 8px;
+      font-size: 0.88rem;
+      margin-bottom: 10px;
       width: fit-content;
     }
     .day-card.completed .day-badge { background: var(--mint-dark); }
-    .day-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
-    .day-card p { font-size: 0.86rem; color: #5C6B73; margin-bottom: 10px; line-height: 1.4; }
-    .day-meta { font-size: 0.78rem; color: #1971C2; font-weight: bold; margin-bottom: 8px; }
-    .star-status { font-weight: bold; color: #F08C00; font-size: 0.92rem; }
+    .day-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
+    .star-status { font-weight: bold; color: #F08C00; font-size: 0.95rem; }
 
-    /* 사전 학습 박스 (만화/동화/영상/지도 미리보기) */
+    /* 사전 학습 박스 */
     .learn-box {
       background: #F8FBFF;
       border: 3px solid var(--sky);
@@ -267,24 +265,16 @@
       padding: 20px;
       margin-bottom: 18px;
     }
-    .media-tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
+    .school-map-wrap {
+      text-align: center;
+      margin-top: 10px;
     }
-    .media-tab {
-      padding: 7px 14px;
-      border-radius: 12px;
-      border: 2px solid var(--sky);
-      background: var(--white);
-      font-family: 'Jua', sans-serif;
-      font-size: 0.95rem;
-      cursor: pointer;
-    }
-    .media-tab.active {
-      background: var(--yellow);
-      border-color: var(--yellow-dark);
+    .school-map-wrap img {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 18px;
+      border: 3px solid var(--mint-dark);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
     }
     .comic-grid {
       display: grid;
@@ -301,72 +291,11 @@
     .panel-cut {
       font-family: 'Jua', sans-serif;
       color: #1971C2;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       margin-bottom: 6px;
     }
     .panel-emoji { font-size: 2rem; margin-bottom: 6px; }
     .panel-text { font-size: 0.92rem; line-height: 1.45; }
-
-    .video-box {
-      background: #FFF9DB;
-      border: 2px dashed var(--yellow-dark);
-      border-radius: 16px;
-      padding: 16px;
-      text-align: center;
-    }
-
-    /* 층별 지도 클릭 찾기 미션 (DAY 1) */
-    .floor-mission-banner {
-      background: var(--mint);
-      border: 2px solid var(--mint-dark);
-      border-radius: 16px;
-      padding: 14px 18px;
-      margin-bottom: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .floor-map-board {
-      background: #E7F5FF;
-      border: 3px solid var(--sky);
-      border-radius: 22px;
-      padding: 18px;
-      margin-bottom: 14px;
-    }
-    .floor-title {
-      font-family: 'Jua', sans-serif;
-      font-size: 1.25rem;
-      color: #1864AB;
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .map-spots-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
-    .spot-btn {
-      background: var(--white);
-      border: 3px solid var(--sky);
-      border-radius: 16px;
-      padding: 16px 12px;
-      text-align: center;
-      cursor: pointer;
-      transition: 0.15s;
-      font-family: 'Noto Sans KR', sans-serif;
-    }
-    .spot-btn:hover {
-      background: var(--cream);
-      transform: translateY(-2px);
-      border-color: var(--coral);
-    }
-    .spot-btn .spot-icon { font-size: 1.9rem; display: block; margin-bottom: 6px; }
-    .spot-btn .spot-name { font-family: 'Jua', sans-serif; font-size: 1.1rem; display: block; }
-    .spot-btn .spot-sub { font-size: 0.78rem; color: #868E96; }
 
     /* 퀴즈 영역 */
     .quiz-card {
@@ -375,7 +304,15 @@
       padding: 20px;
       border: 2px solid #DEE2E6;
     }
-    .quiz-q { font-size: 1.15rem; font-weight: bold; margin-bottom: 14px; line-height: 1.5; }
+    .quiz-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .quiz-q { font-size: 1.18rem; font-weight: bold; margin-bottom: 14px; line-height: 1.5; }
     .options-list { display: flex; flex-direction: column; gap: 10px; }
     .option-btn {
       background: var(--white);
@@ -383,7 +320,7 @@
       border-radius: 14px;
       padding: 13px 16px;
       text-align: left;
-      font-size: 0.98rem;
+      font-size: 1rem;
       cursor: pointer;
       transition: 0.15s;
     }
@@ -399,6 +336,22 @@
     }
     .feedback-correct { background: #D3F9D8; color: #2B8A3E; border: 2px solid #51CF66; }
     .feedback-wrong { background: #FFE3E3; color: #C92A2A; border: 2px solid #FF8787; }
+
+    /* 미니 지도 모달/토글 */
+    .mini-map-drawer {
+      margin-top: 14px;
+      padding: 14px;
+      background: var(--white);
+      border: 2px dashed var(--sky);
+      border-radius: 16px;
+      text-align: center;
+      display: none;
+    }
+    .mini-map-drawer img {
+      width: 100%;
+      max-width: 380px;
+      border-radius: 12px;
+    }
 
     /* 학습 기록 */
     .record-grid {
@@ -444,12 +397,13 @@
     <main id="mainContent"></main>
 
     <footer>
-      Forest Elementary School • 멍쌤(Mung Teacher)과 함께하는 "보면 따라하는 규칙" (1학년 30~60분 학습 모듈 프로토타입)
+      Forest Elementary School • 멍쌤(Mung Teacher)과 함께하는 "보면 따라하는 규칙"
     </footer>
   </div>
 
   <script>
-    const MUNG_IMG = "mung-teacher.jpg"; // GitHub 루트에 업로드할 멍쌤 이미지 파일명
+    const MUNG_IMG = "mung-teacher.jpg";       // 멍쌤 캐릭터 이미지
+    const SCHOOL_MAP_IMG = "school-map-6f.png"; // 6층 학교 단면도 지도 이미지
 
     function renderMungAvatar(sizeClass = "mung-wrap") {
       return `
@@ -460,109 +414,108 @@
       `;
     }
 
-    // DAY 1 ~ DAY 5 전체 데이터 (사전 학습 콘텐츠 + 미션/퀴즈 + 즉각 피드백)
     const curriculum = [
       {
         day: 1,
         title: "학교 탐험하기",
-        duration: "약 40~60분 분량",
-        desc: "1층~4층 지도를 미리 보고, 층별 목표 공간을 클릭해서 찾아봐요!",
-        badgeName: "층별 학교 지도 마스터",
+        badgeName: "6층 학교 지도 마스터",
         badgeIcon: "🗺️",
-        guideIntro: "안녕! 나는 1학년 담임 멍쌤이야 🐶 '보면 따라하는 규칙'으로 층별 지도를 먼저 보고 교실과 특별실을 찾아보자!",
-        // 사전 학습 자료 (층별 지도 미리보기 + 동화/가이드)
-        preLearn: {
-          summary: "퀴즈·미션 전에 먼저 각 층(1층~4층)에 어떤 공간이 있는지 지도로 살펴보세요!",
-          floorsPreview: [
-            { floor: "1층", places: "1-5반 교실, 교무실, 현관 신발장, 안내 데스크" },
-            { floor: "2층", places: "음악실, 미술실, 2학년 교실, 과학실" },
-            { floor: "3층", places: "강당(다목적실), 도서관, 컴퓨터실" },
-            { floor: "4층", places: "1학년 급식실, 옥상 정원, 방송실" }
-          ],
-          story: [
-            { cut: "1컷 · 지도 보기", emoji: "🧭", text: "학교 건물은 층마다 가는 곳이 달라요. 먼저 층별 안내도를 훑어보면 길을 잃지 않아요!" },
-            { cut: "2컷 · 1층과 2층", emoji: "🎵", text: "1층에는 1-5반이 있고, 계단을 올라가면 2층에 음악실이 있어요." },
-            { cut: "3컷 · 3층과 4층", emoji: "🍽️", text: "3층에는 넓은 강당이 있고, 4층에는 1학년 급식실이 있어요!" }
-          ],
-          videoNote: "추천 영상/동화 슬롯: [1학년 학교 층별 탐험 애니메이션(약 3분)] — 추후 유튜브/MP4 링크 연결 가능"
-        },
-        // 층별 클릭 찾기 미션 (요청하신 1층 1-5반, 2층 음악실, 3층 강당, 4층 1학년 급식실)
-        floorMissions: [
+        guideIntro: "안녕! 나는 1학년 담임 멍쌤이야 🐶 먼저 1층부터 6층까지 우리 학교 지도를 눈으로 익힌 다음 10문제 퀴즈를 풀어보자!",
+        preLearnType: "schoolMap",
+        preLearnSummary: "1층~6층 안내도를 보고 각 층에 어떤 교실과 특별실이 있는지 살펴보세요!",
+        floorsBackup: [
+          { cut: "6층", emoji: "🍱", text: "6학년 교실 & 급식실" },
+          { cut: "5층", emoji: "🔬", text: "5학년 교실 & 과학실" },
+          { cut: "4층", emoji: "🎤", text: "4학년 교실 & 강당" },
+          { cut: "3층", emoji: "🏀", text: "3학년 교실 & 체육실" },
+          { cut: "2층", emoji: "🎨", text: "2학년 교실 & 미술실" },
+          { cut: "1층", emoji: "🎹", text: "1학년 교실 & 음악실" }
+        ],
+        quizzes: [
           {
-            floorLabel: "1층 지도",
-            target: "1-5반",
-            prompt: "1층 지도에서 '1-5반'을 찾아 클릭해 보세요!",
-            spots: [
-              { id: "c15", name: "1-5반", icon: "🏫", sub: "1학년 교실" },
-              { id: "office", name: "교무실", icon: "💼", sub: "선생님 사무실" },
-              { id: "shoe", name: "신발장", icon: "👟", sub: "실내화 갈아신는 곳" },
-              { id: "lobby", name: "중앙 현관", icon: "🚪", sub: "등·하교 입구" }
-            ],
-            correctId: "c15",
-            correctMsg: "정답이야! 1층에서 '1-5반'을 정확히 찾았어! 이제 2층으로 올라가 보자.",
-            wrongMsg: "여기는 다른 곳이야! 1층에서 '1-5반' 교실 카드를 다시 찾아 클릭해 보자."
+            q: "우리 1학년 친구들이 공부하는 '1학년 교실'은 몇 층에 있을까요?",
+            options: ["1층", "2층", "3층", "4층"],
+            answer: 0,
+            correctMsg: "정답이야! 1층에는 1학년 교실과 음악실이 있어.",
+            wrongMsg: "아쉬워! 1학년 교실은 가장 아래층인 1층에 있어. 다시 골라볼까?"
           },
           {
-            floorLabel: "2층 지도",
-            target: "음악실",
-            prompt: "2층 지도에서 '음악실'을 찾아 클릭해 보세요!",
-            spots: [
-              { id: "art", name: "미술실", icon: "🎨", sub: "그림·만들기" },
-              { id: "music", name: "음악실", icon: "🎹", sub: "노래·악기 수업" },
-              { id: "sci", name: "과학실", icon: "🔬", sub: "관찰·탐구" },
-              { id: "rest2", name: "2층 화장실", icon: "🚻", sub: "복도 옆" }
-            ],
-            correctId: "music",
-            correctMsg: "딩동댕! 2층 '음악실'을 잘 찾았어! 피아노 소리가 들리는 것 같지?",
-            wrongMsg: "아쉬워! '음악실'은 노래하고 악기를 연주하는 곳이야. 다시 찾아볼까?"
+            q: "피아노와 악기를 연주하는 '음악실'은 몇 층에 있을까요?",
+            options: ["1층", "2층", "3층", "4층"],
+            answer: 0,
+            correctMsg: "딩동댕! 음악실은 1학년 교실과 같은 1층에 있어!",
+            wrongMsg: "지도 1층을 떠올려 보자! 1학년 교실 옆에 음악실이 있어."
           },
           {
-            floorLabel: "3층 지도",
-            target: "강당",
-            prompt: "3층 지도에서 '강당'을 찾아 클릭해 보세요!",
-            spots: [
-              { id: "lib", name: "도서관", icon: "📚", sub: "책 읽는 곳" },
-              { id: "auditorium", name: "강당", icon: "🏀", sub: "체육·행사 공간" },
-              { id: "comp", name: "컴퓨터실", icon: "💻", sub: "디지털 학습" },
-              { id: "club", name: "동아리실", icon: "🎭", sub: "특별 활동" }
-            ],
-            correctId: "auditorium",
-            correctMsg: "멋져! 3층 '강당'을 딱 맞혔어! 몸을 움직이고 행사할 때 모이는 곳이야.",
-            wrongMsg: "그곳은 다른 특별실이야! 3층 지도에서 '강당'을 다시 찾아 클릭해 보자."
+            q: "'2학년 교실'과 그림을 그리는 '미술실'은 몇 층에 있을까요?",
+            options: ["1층", "2층", "3층", "5층"],
+            answer: 1,
+            correctMsg: "맞았어! 2층에는 2학년 교실과 미술실이 나란히 있어.",
+            wrongMsg: "2학년 교실이 있는 층과 똑같아! 2층을 다시 골라보자."
           },
           {
-            floorLabel: "4층 지도",
-            target: "1학년 급식실",
-            prompt: "4층 지도에서 '1학년 급식실'을 찾아 클릭해 보세요!",
-            spots: [
-              { id: "garden", name: "옥상 정원", icon: "🌿", sub: "초록 쉼터" },
-              { id: "cast", name: "방송실", icon: "🎙️", sub: "교내 방송" },
-              { id: "cafeteria1", name: "1학년 급식실", icon: "🍱", sub: "맛있는 점심시간" },
-              { id: "storage", name: "교구실", icon: "📦", sub: "수업 도구 보관" }
-            ],
-            correctId: "cafeteria1",
-            correctMsg: "최고야! 4층 '1학년 급식실'까지 모두 찾았어! 배고플 때 위치를 꼭 기억하자.",
-            wrongMsg: "4층에서 맛있는 점심을 먹는 '1학년 급식실'을 다시 찾아 클릭해 보자!"
+            q: "'3학년 교실'과 공놀이를 하는 '체육실'은 몇 층에 있을까요?",
+            options: ["2층", "3층", "4층", "6층"],
+            answer: 1,
+            correctMsg: "최고야! 3층에는 3학년 교실과 체육실이 있어!",
+            wrongMsg: "3학년이 쓰는 층이니까 3층이야! 다시 선택해 보자."
+          },
+          {
+            q: "'4학년 교실'과 행사가 열리는 넓은 '강당'은 몇 층에 있을까요?",
+            options: ["3층", "4층", "5층", "6층"],
+            answer: 1,
+            correctMsg: "정답! 4층에는 4학년 교실과 강당이 있어.",
+            wrongMsg: "4학년 교실과 같은 층인 4층을 다시 찾아볼까?"
+          },
+          {
+            q: "'5학년 교실'과 실험을 하는 '과학실'은 몇 층에 있을까요?",
+            options: ["3층", "4층", "5층", "6층"],
+            answer: 2,
+            correctMsg: "딩동댕! 5층에는 5학년 교실과 과학실이 있어!",
+            wrongMsg: "5학년 교실이 있는 5층을 다시 골라보자!"
+          },
+          {
+            q: "맛있는 점심을 먹는 '급식실'은 몇 층에 있을까요?",
+            options: ["2층", "4층", "5층", "6층"],
+            answer: 3,
+            correctMsg: "완벽해! 꼭대기 6층에 6학년 교실과 급식실이 있어!",
+            wrongMsg: "급식실은 가장 위층인 6층에 있어. 다시 선택해 보자!"
+          },
+          {
+            q: "다음 중 '2층'에 있는 것은 무엇일까요?",
+            options: ["음악실", "미술실", "강당", "급식실"],
+            answer: 1,
+            correctMsg: "정답이야! 2층에는 2학년 교실과 미술실이 있지.",
+            wrongMsg: "2층은 팔레트와 붓이 있는 '미술실'이 있는 층이야!"
+          },
+          {
+            q: "다음 중 '3층'에 있는 것은 무엇일까요?",
+            options: ["1학년 교실", "체육실", "과학실", "급식실"],
+            answer: 1,
+            correctMsg: "잘했어! 3층에는 3학년 교실과 체육실이 있어.",
+            wrongMsg: "3층에는 농구공·축구공이 있는 '체육실'이 있어!"
+          },
+          {
+            q: "다음 중 '6층'에 있는 것은 무엇일까요?",
+            options: ["2학년 교실", "강당", "과학실", "급식실"],
+            answer: 3,
+            correctMsg: "짝짝짝! 10문제를 모두 맞혔어! 이제 학교 지도는 완벽하게 외웠구나!",
+            wrongMsg: "6층에는 6학년 교실과 맛있는 밥을 먹는 '급식실'이 있어!"
           }
         ]
       },
       {
         day: 2,
         title: "학교생활 배우기",
-        duration: "약 30~50분 분량",
-        desc: "아침·쉬는·점심시간과 사물함 이용법을 동화로 먼저 배워요.",
         badgeName: "척척 학교생활 박사",
         badgeIcon: "🎒",
         guideIntro: "하루 일과를 미리 알면 학교생활이 훨씬 쉬워져! 동화 컷을 먼저 읽고 퀴즈에 도전해 보자.",
-        preLearn: {
-          summary: "동화 속 1학년 친구의 하루를 먼저 살펴보세요.",
-          story: [
-            { cut: "1컷 · 아침 시간", emoji: "🌅", text: "등교 후 실내화로 갈아신고 교실에 들어와 가방은 사물함에, 알림장은 책상에 꺼내요." },
-            { cut: "2컷 · 쉬는 시간", emoji: "⏰", text: "화장실에 다녀오고 물을 마신 뒤, 다음 시간 책을 미리 올려두면 마음이 든든해요." },
-            { cut: "3컷 · 점심시간", emoji: "🍽️", text: "손을 깨끗이 씻고 줄을 서서 급식을 먹고, 먹은 뒤에는 자리를 깔끔하게 정리해요." }
-          ],
-          videoNote: "사전 학습 자료: [1학년 하루 일과 그림동화 & 사물함 정리 가이드]"
-        },
+        preLearnSummary: "동화 속 1학년 친구의 하루를 먼저 살펴보세요.",
+        story: [
+          { cut: "1컷 · 아침 시간", emoji: "🌅", text: "등교 후 실내화로 갈아신고 교실에 들어와 가방은 사물함에, 알림장은 책상에 꺼내요." },
+          { cut: "2컷 · 쉬는 시간", emoji: "⏰", text: "화장실에 다녀오고 물을 마신 뒤, 다음 시간 책을 미리 올려두면 마음이 든든해요." },
+          { cut: "3컷 · 점심시간", emoji: "🍽️", text: "손을 깨끗이 씻고 줄을 서서 급식을 먹고, 먹은 뒤에는 자리를 깔끔하게 정리해요." }
+        ],
         quizzes: [
           {
             q: "아침에 교실에 도착한 뒤 가방과 사물함은 어떻게 이용하는 것이 좋을까요?",
@@ -591,20 +544,15 @@
       {
         day: 3,
         title: "대화 연습하기",
-        duration: "약 30~50분 분량",
-        desc: "인사·도움 요청·사과·질문 표현을 만화로 먼저 익혀요.",
         badgeName: "용기 있는 대화왕",
         badgeIcon: "💬",
         guideIntro: "말로 마음을 전하는 연습을 해보자! 만화 장면을 먼저 보고 알맞은 말을 골라봐.",
-        preLearn: {
-          summary: "선생님·친구와 이야기할 때 쓰는 다정한 말투를 먼저 확인하세요.",
-          story: [
-            { cut: "1컷 · 인사와 질문", emoji: "🙋", text: "궁금한 점이 생기면 손을 들고 '선생님, 이거 어떻게 하나요?'라고 물어봐요." },
-            { cut: "2컷 · 도움 요청", emoji: "🤝", text: "혼자 하기 어려울 때는 '도와줄 수 있니?', '고마워!'라고 따뜻하게 말해요." },
-            { cut: "3컷 · 사과하기", emoji: "💛", text: "실수했을 때는 피하지 않고 '미안해, 괜찮니?'라고 진심을 담아 사과해요." }
-          ],
-          videoNote: "사전 학습 자료: [다정한 말투 만화 3컷 — 인사·부탁·사과]"
-        },
+        preLearnSummary: "선생님·친구와 이야기할 때 쓰는 다정한 말투를 먼저 확인하세요.",
+        story: [
+          { cut: "1컷 · 인사와 질문", emoji: "🙋", text: "궁금한 점이 생기면 손을 들고 '선생님, 이거 어떻게 하나요?'라고 물어봐요." },
+          { cut: "2컷 · 도움 요청", emoji: "🤝", text: "혼자 하기 어려울 때는 '도와줄 수 있니?', '고마워!'라고 따뜻하게 말해요." },
+          { cut: "3컷 · 사과하기", emoji: "💛", text: "실수했을 때는 피하지 않고 '미안해, 괜찮니?'라고 진심을 담아 사과해요." }
+        ],
         quizzes: [
           {
             q: "친구와 부딪혀서 친구 책이 바닥에 떨어졌어요. 어떻게 말하는 것이 좋을까요?",
@@ -633,20 +581,15 @@
       {
         day: 4,
         title: "상황 대처하기",
-        duration: "약 30~50분 분량",
-        desc: "책·필기구 분실, 긴급 전화, 아플 때 대처법을 미리 배워요.",
         badgeName: "침착한 해결사",
         badgeIcon: "🦸",
         guideIntro: "예상치 못한 일이 생겨도 당황하지 않아도 돼! 멍쌤이 알려주는 대처법을 먼저 읽어보자.",
-        preLearn: {
-          summary: "당황스러운 상황이 왔을 때 차분히 행동하는 순서를 익혀보세요.",
-          story: [
-            { cut: "1컷 · 준비물 없음", emoji: "✏️", text: "책이나 연필·지우개가 없어도 울지 말고 선생님께 말씀드리면 함께 해결할 수 있어요." },
-            { cut: "2컷 · 아플 때", emoji: "🏥", text: "배가 아프거나 다치면 참지 말고 선생님께 알린 뒤 보건실에 가요." },
-            { cut: "3컷 · 긴급 연락", emoji: "📞", text: "엄마·아빠께 꼭 전화해야 할 때는 혼자 나가지 말고 선생님께 도움을 요청해요." }
-          ],
-          videoNote: "사전 학습 자료: [당황하지 마! 1학년 상황 대처 동화]"
-        },
+        preLearnSummary: "당황스러운 상황이 왔을 때 차분히 행동하는 순서를 익혀보세요.",
+        story: [
+          { cut: "1컷 · 준비물 없음", emoji: "✏️", text: "책이나 연필·지우개가 없어도 울지 말고 선생님께 말씀드리면 함께 해결할 수 있어요." },
+          { cut: "2컷 · 아플 때", emoji: "🏥", text: "배가 아프거나 다치면 참지 말고 선생님께 알린 뒤 보건실에 가요." },
+          { cut: "3컷 · 긴급 연락", emoji: "📞", text: "엄마·아빠께 꼭 전화해야 할 때는 혼자 나가지 말고 선생님께 도움을 요청해요." }
+        ],
         quizzes: [
           {
             q: "책을 집에 두고 와서 책이 없어요! 가장 먼저 어떻게 해야 할까요?",
@@ -675,20 +618,15 @@
       {
         day: 5,
         title: "생활 수칙 배우기",
-        duration: "약 30~50분 분량",
-        desc: "복도·급식실·교실·수업 시간 안전 수칙을 학습하고 확인해요.",
         badgeName: "우리 학교 안전 지킴이",
         badgeIcon: "🛡️",
         guideIntro: "모두가 안전한 학교를 위해 멍쌤의 '보면 따라하는 규칙'을 먼저 살펴보자!",
-        preLearn: {
-          summary: "장소와 시간마다 지켜야 할 4가지 핵심 생활·안전 수칙입니다.",
-          story: [
-            { cut: "1컷 · 복도와 교실", emoji: "🚶", text: "복도에서는 뛰지 않고 걷고, 교실에서는 큰 소리로 소리 지르지 않아요." },
-            { cut: "2컷 · 급식실", emoji: "🍚", text: "급식실에서는 차례를 지키며 새치기하지 않고 질서 있게 줄을 서요." },
-            { cut: "3컷 · 수업 시간", emoji: "🪑", text: "수업 시간에는 자리에 바르게 앉아 집중하며 친구와 함께 배워요." }
-          ],
-          videoNote: "사전 학습 자료: [멍쌤의 보면 따라하는 안전 수칙 가이드]"
-        },
+        preLearnSummary: "장소와 시간마다 지켜야 할 4가지 핵심 생활·안전 수칙입니다.",
+        story: [
+          { cut: "1컷 · 복도와 교실", emoji: "🚶", text: "복도에서는 뛰지 않고 걷고, 교실에서는 큰 소리로 소리 지르지 않아요." },
+          { cut: "2컷 · 급식실", emoji: "🍚", text: "급식실에서는 차례를 지키며 새치기하지 않고 질서 있게 줄을 서요." },
+          { cut: "3컷 · 수업 시간", emoji: "🪑", text: "수업 시간에는 자리에 바르게 앉아 집중하며 친구와 함께 배워요." }
+        ],
         quizzes: [
           {
             q: "급식실 줄을 서는데 앞사람이 늦게 가는 것 같아요. 어떻게 해야 할까요?",
@@ -716,14 +654,13 @@
       }
     ];
 
-    let state = JSON.parse(localStorage.getItem("forestSchoolStateV2")) || {
+    let state = JSON.parse(localStorage.getItem("forestSchoolStateV3")) || {
       studentName: "",
-      completedDays: [],
-      completedFloorMissions: []
+      completedDays: []
     };
 
     function saveState() {
-      localStorage.setItem("forestSchoolStateV2", JSON.stringify(state));
+      localStorage.setItem("forestSchoolStateV3", JSON.stringify(state));
     }
 
     const mainEl = document.getElementById("mainContent");
@@ -755,7 +692,7 @@
           <div class="slogan">낯선 학교가 설렘으로, 두려움이 자신감으로 바뀌는 첫걸음</div>
           <p style="line-height:1.6; color:#495057;">
             안녕! 나는 <strong>Forest Elementary School</strong> 1학년 담임 <strong>멍쌤</strong>이야.<br/>
-            "보면 따라하는 규칙"으로 먼저 공부하고, 클릭 미션과 퀴즈로 자신감을 키워보자!
+            "보면 따라하는 규칙"으로 먼저 공부하고, 퀴즈로 자신감을 키워보자!
           </p>
           <div class="input-group">
             <input type="text" id="nameInput" placeholder="예: 학생1" value="학생1" maxlength="12" />
@@ -773,6 +710,7 @@
       renderHub();
     }
 
+    // 간결해진 메인 허브 화면
     function renderHub() {
       updateHeader();
       const cardsHtml = curriculum.map(item => {
@@ -782,10 +720,8 @@
             <div>
               <span class="day-badge">DAY ${item.day}</span>
               <h3>${item.title}</h3>
-              <div class="day-meta">📚 사전학습 + 미션/퀴즈 (${item.duration})</div>
-              <p>${item.desc}</p>
             </div>
-            <div class="star-status">${done ? '⭐ 완료! (배지 획득)' : '☆ 학습 시작하기'}</div>
+            <div class="star-status">${done ? '⭐ 학습 완료!' : '☆ 학습 시작하기'}</div>
           </div>
         `;
       }).join("");
@@ -795,7 +731,7 @@
           ${renderMungAvatar()}
           <div class="guide-text">
             <h3>멍쌤 (Mung Teacher) <span class="guide-sub">1학년 담임 · 보면 따라하는 규칙</span></h3>
-            <p><strong>${state.studentName}</strong> 탐험가, <strong>"오늘은 어떤 모험을 해볼까요?"</strong><br/>각 DAY를 누르면 <strong>사전 학습 자료</strong>를 먼저 본 뒤 미션과 퀴즈를 풀 수 있어!</p>
+            <p><strong>${state.studentName}</strong> 탐험가, <strong>"오늘은 어떤 모험을 해볼까요?"</strong></p>
           </div>
         </div>
         <div class="day-grid">${cardsHtml}</div>
@@ -803,14 +739,10 @@
     }
 
     let currentDay = null;
-    let activeMediaTab = "story";
-    let floorStepIdx = 0;
     let quizStepIdx = 0;
 
     function openDay(dayNum) {
       currentDay = curriculum.find(d => d.day === dayNum);
-      activeMediaTab = currentDay.preLearn.floorsPreview ? "map" : "story";
-      floorStepIdx = 0;
       quizStepIdx = 0;
       renderPreLearn();
     }
@@ -818,36 +750,41 @@
     function renderStepper(phase) {
       return `
         <div class="step-stepper">
-          <span class="step-pill ${phase === 'learn' ? 'active' : 'done'}">1단계: 사전 학습(지도·만화·영상)</span>
-          <span class="step-pill ${phase === 'practice' ? 'active' : ''}">2단계: 미션 / 퀴즈 도전</span>
+          <span class="step-pill ${phase === 'learn' ? 'active' : 'done'}">1단계: 사전 학습</span>
+          <span class="step-pill ${phase === 'practice' ? 'active' : ''}">2단계: 확인 퀴즈</span>
           <span class="step-pill">3단계: 별·배지 획득</span>
         </div>
       `;
     }
 
-    // 1단계: 사전 학습 화면
+    // 1단계: 사전 학습 화면 (DAY 1은 6층 지도 이미지, DAY 2~5는 동화/만화 카드)
     function renderPreLearn() {
-      const p = currentDay.preLearn;
-      const hasFloorPreview = !!p.floorsPreview;
+      let learnBodyHtml = "";
 
-      let contentHtml = "";
-      if (activeMediaTab === "map" && hasFloorPreview) {
-        contentHtml = `
-          <p style="margin-bottom:10px; font-weight:bold; color:#1864AB;">${p.summary}</p>
-          <div class="comic-grid">
-            ${p.floorsPreview.map(f => `
-              <div class="comic-panel">
-                <div class="panel-cut">🏢 ${f.floor} 안내</div>
-                <div class="panel-text">${f.places}</div>
-              </div>
-            `).join("")}
+      if (currentDay.preLearnType === "schoolMap") {
+        const backupCards = currentDay.floorsBackup.map(f => `
+          <div class="comic-panel">
+            <div class="panel-cut">🏢 ${f.cut}</div>
+            <div class="panel-emoji">${f.emoji}</div>
+            <div class="panel-text">${f.text}</div>
+          </div>
+        `).join("");
+
+        learnBodyHtml = `
+          <p style="margin-bottom:12px; font-weight:bold; color:#1864AB;">${currentDay.preLearnSummary}</p>
+          <div class="school-map-wrap">
+            <img src="${SCHOOL_MAP_IMG}" alt="6층 초등학교 지도"
+                 onerror="this.style.display='none'; document.getElementById('mapFallbackGrid').style.display='grid';" />
+          </div>
+          <div id="mapFallbackGrid" class="comic-grid" style="display:none;">
+            ${backupCards}
           </div>
         `;
-      } else if (activeMediaTab === "story") {
-        contentHtml = `
-          <p style="margin-bottom:10px; font-weight:bold; color:#1864AB;">${p.summary}</p>
+      } else {
+        learnBodyHtml = `
+          <p style="margin-bottom:12px; font-weight:bold; color:#1864AB;">${currentDay.preLearnSummary}</p>
           <div class="comic-grid">
-            ${p.story.map(s => `
+            ${currentDay.story.map(s => `
               <div class="comic-panel">
                 <div class="panel-cut">${s.cut}</div>
                 <div class="panel-emoji">${s.emoji}</div>
@@ -856,23 +793,7 @@
             `).join("")}
           </div>
         `;
-      } else {
-        contentHtml = `
-          <div class="video-box">
-            <div style="font-size:2.2rem; margin-bottom:6px;">🎬</div>
-            <p style="font-weight:bold; margin-bottom:6px;">${p.videoNote}</p>
-            <p style="font-size:0.88rem; color:#5C6B73;">
-              동화·만화 컷으로 핵심 내용을 먼저 익힌 뒤, 오른쪽 버튼으로 실제 미션과 퀴즈를 진행해 보세요!
-            </p>
-          </div>
-        `;
       }
-
-      const nextBtnText = currentDay.day === 1
-        ? "사전 지도 학습 완료! 층별 클릭 찾기 미션 시작 🗺️"
-        : "사전 학습 완료! 퀴즈 풀러 가기 ✏️";
-
-      const nextAction = currentDay.day === 1 ? "renderFloorMission()" : "renderQuiz()";
 
       mainEl.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
@@ -883,108 +804,34 @@
         <div class="guide-box">
           ${renderMungAvatar()}
           <div class="guide-text">
-            <h3>멍쌤의 사전 학습 안내</h3>
+            <h3>멍쌤의 사전 학습</h3>
             <p>${currentDay.guideIntro}</p>
           </div>
         </div>
         <div class="learn-box">
-          <div class="media-tabs">
-            ${hasFloorPreview ? `<button class="media-tab ${activeMediaTab === 'map' ? 'active' : ''}" onclick="switchMedia('map')">🗺️ 층별 지도 미리보기</button>` : ''}
-            <button class="media-tab ${activeMediaTab === 'story' ? 'active' : ''}" onclick="switchMedia('story')">📖 만화·동화 컷</button>
-            <button class="media-tab ${activeMediaTab === 'video' ? 'active' : ''}" onclick="switchMedia('video')">🎬 영상·학습 안내</button>
-          </div>
-          ${contentHtml}
+          ${learnBodyHtml}
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
           <button class="btn btn-gray" onclick="renderHub()">목록으로</button>
-          <button class="btn btn-primary" onclick="${nextAction}">${nextBtnText}</button>
+          <button class="btn btn-primary" onclick="renderQuiz()">다 봤어요! 퀴즈 풀기 (${currentDay.quizzes.length}문제) ✏️</button>
         </div>
       `;
     }
 
-    function switchMedia(tabName) {
-      activeMediaTab = tabName;
-      renderPreLearn();
-    }
-
-    // DAY 1: 층별 지도에서 목표 공간 클릭 찾기 미션
-    function renderFloorMission() {
-      const m = currentDay.floorMissions[floorStepIdx];
-      const spotsHtml = m.spots.map(sp => `
-        <button class="spot-btn" onclick="checkFloorSpot('${sp.id}')">
-          <span class="spot-icon">${sp.icon}</span>
-          <span class="spot-name">${sp.name}</span>
-          <span class="spot-sub">${sp.sub}</span>
-        </button>
-      `).join("");
-
-      mainEl.innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <h2 style="color:#1971C2;">DAY 1. 학교 탐험하기 (${floorStepIdx + 1} / ${currentDay.floorMissions.length}층)</h2>
-          <button class="btn btn-gray" onclick="renderPreLearn()">← 사전 학습 다시 보기</button>
-        </div>
-        ${renderStepper("practice")}
-        <div class="guide-box">
-          ${renderMungAvatar()}
-          <div class="guide-text">
-            <h3>멍쌤의 층별 찾기 미션</h3>
-            <p>${m.prompt}</p>
-          </div>
-        </div>
-        <div class="floor-mission-banner">
-          <div>
-            <strong>🎯 찾을 곳:</strong> <span class="jua" style="font-size:1.25rem;">${m.floorLabel} → "${m.target}"</span>
-          </div>
-          <span class="pill">미션 ${floorStepIdx + 1}/${currentDay.floorMissions.length}</span>
-        </div>
-        <div class="floor-map-board">
-          <div class="floor-title">
-            <span>🏫 Forest Elementary School — ${m.floorLabel}</span>
-            <span style="font-size:0.85rem; color:#495057;">정답 장소를 클릭하세요!</span>
-          </div>
-          <div class="map-spots-grid">${spotsHtml}</div>
-        </div>
-        <div id="floorFeedback" class="feedback-box"></div>
-      `;
-    }
-
-    function checkFloorSpot(clickedId) {
-      const m = currentDay.floorMissions[floorStepIdx];
-      const fb = document.getElementById("floorFeedback");
-      fb.style.display = "block";
-
-      if (clickedId === m.correctId) {
-        fb.className = "feedback-box feedback-correct";
-        const isLast = floorStepIdx === currentDay.floorMissions.length - 1;
-        fb.innerHTML = `
-          <div>🐶 멍쌤: "${m.correctMsg}"</div>
-          <div style="margin-top:10px;">
-            <button class="btn btn-mint" onclick="${isLast ? 'completeDay()' : 'nextFloorMission()'}">
-              ${isLast ? '모든 층 탐험 완료! 배지 받기 ⭐' : '다음 층 지도 보기 →'}
-            </button>
-          </div>
-        `;
-      } else {
-        fb.className = "feedback-box feedback-wrong";
-        fb.innerHTML = `🐶 멍쌤: "${m.wrongMsg}"`;
-      }
-    }
-
-    function nextFloorMission() {
-      floorStepIdx++;
-      renderFloorMission();
-    }
-
-    // DAY 2 ~ 5: 퀴즈 화면
+    // 2단계: 퀴즈 화면
     function renderQuiz() {
       const qObj = currentDay.quizzes[quizStepIdx];
       const optsHtml = qObj.options.map((op, idx) => `
         <button class="option-btn" onclick="checkQuiz(${idx})">${idx + 1}. ${op}</button>
       `).join("");
 
+      const mapHintBtn = currentDay.preLearnType === "schoolMap"
+        ? `<button class="btn btn-yellow" style="padding:6px 12px; font-size:0.85rem;" onclick="toggleMiniMap()">🗺️ 지도 살짝 보기</button>`
+        : "";
+
       mainEl.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <h2 style="color:#1971C2;">DAY ${currentDay.day}. ${currentDay.title} (퀴즈 ${quizStepIdx + 1}/${currentDay.quizzes.length})</h2>
+          <h2 style="color:#1971C2;">DAY ${currentDay.day}. ${currentDay.title}</h2>
           <button class="btn btn-gray" onclick="renderPreLearn()">← 사전 학습 다시 보기</button>
         </div>
         ${renderStepper("practice")}
@@ -992,15 +839,30 @@
           ${renderMungAvatar()}
           <div class="guide-text">
             <h3>멍쌤의 확인 퀴즈</h3>
-            <p>사전 학습에서 본 내용을 떠올리며 알맞은 답을 골라보자!</p>
+            <p>사전 학습에서 본 내용을 떠올리며 알맞은 번호를 눌러보자!</p>
           </div>
         </div>
         <div class="quiz-card">
-          <div class="quiz-q">Q. ${qObj.q}</div>
+          <div class="quiz-header-row">
+            <span class="pill" style="background:var(--sky-light);">문제 ${quizStepIdx + 1} / ${currentDay.quizzes.length}</span>
+            ${mapHintBtn}
+          </div>
+          <div class="quiz-q">Q${quizStepIdx + 1}. ${qObj.q}</div>
           <div class="options-list">${optsHtml}</div>
           <div id="quizFeedback" class="feedback-box"></div>
+          ${currentDay.preLearnType === "schoolMap" ? `
+            <div id="miniMapDrawer" class="mini-map-drawer">
+              <img src="${SCHOOL_MAP_IMG}" alt="학교 지도 힌트" onerror="this.parentElement.innerHTML='<p>1층:1학년·음악실 / 2층:2학년·미술실 / 3층:3학년·체육실 / 4층:4학년·강당 / 5층:5학년·과학실 / 6층:6학년·급식실</p>';" />
+            </div>
+          ` : ''}
         </div>
       `;
+    }
+
+    function toggleMiniMap() {
+      const drawer = document.getElementById("miniMapDrawer");
+      if (!drawer) return;
+      drawer.style.display = drawer.style.display === "block" ? "none" : "block";
     }
 
     function checkQuiz(selected) {
@@ -1089,8 +951,8 @@
 
     function resetProgress() {
       if (confirm("학습 기록과 이름을 초기화할까요?")) {
-        localStorage.removeItem("forestSchoolStateV2");
-        state = { studentName: "", completedDays: [], completedFloorMissions: [] };
+        localStorage.removeItem("forestSchoolStateV3");
+        state = { studentName: "", completedDays: [] };
         renderStartScreen();
       }
     }
